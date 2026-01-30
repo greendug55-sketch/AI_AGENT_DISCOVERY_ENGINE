@@ -1,0 +1,22 @@
+# Credentials
+.env
+
+# Environments
+.venv/
+venv/
+env/
+
+# Cache & Local DB
+.langchain.db
+.langchain.db-journal
+
+# Personal summary
+*.docx
+
+# Python Bytecode
+__pycache__/
+*.py[cod]
+
+# Reports
+technical_discovery_report.md
+discovery_report.md
